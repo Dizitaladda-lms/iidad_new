@@ -141,7 +141,7 @@ export default function Home() {
           "@context": "https://schema.org/",
           "@type": "Product",
           "name": "iidad",
-          "image": "https://www.iidad.com/courseThumbnail/diploma/FULLSTACK%20DEVELOPMENT%2012months.png",
+          "image": "https://www.iidad.com/courseThumbnail/diploma/diploma-fullstack.webp",
           "brand": {
             "@type": "Brand",
             "name": "IIDAD"

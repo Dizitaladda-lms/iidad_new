@@ -353,7 +353,11 @@ const CourseSection2 = ({ variant = "default" }) => {
                     <div className={styles.cardBody}>
                       <div className={styles.cardTopRow}>
                         <span className={styles.programPill}>
-                          {course.duration >= 12 ? 'Diploma' : course.duration >= 6 ? 'Advanced' : 'Certification'}
+                          {course.title.toLowerCase().startsWith('diploma')
+                            ? 'Diploma'
+                            : course.title.toLowerCase().includes('advanced')
+                            ? 'Advanced'
+                            : 'Certification'}
                         </span>
                         <span className={styles.durationBadge}>{course.duration} months</span>
                       </div>

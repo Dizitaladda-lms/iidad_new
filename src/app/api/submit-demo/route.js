@@ -110,25 +110,6 @@ export async function POST(request) {
       console.error("CRM public lead network error:", crmErr.message);
     }
 
-    // Optional secondary backup: Google Apps Script (if configured)
-    if (process.env.GOOGLE_SCRIPT_URL) {
-      try {
-        await fetch(process.env.GOOGLE_SCRIPT_URL, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            ...body,
-            domain: process.env.CRM_DOMAIN || DEFAULT_DOMAIN,
-            source: process.env.CRM_SOURCE || DEFAULT_SOURCE,
-            phone: cleanMobile,
-          }),
-          redirect: "follow",
-        }).catch(() => null);
-      } catch (scriptErr) {
-        console.warn("Secondary Google Script backup error:", scriptErr.message);
-      }
-    }
-
     if (crmSuccess) {
       return NextResponse.json(
         { success: true, message: "Lead captured successfully", data: crmResponseData?.data },

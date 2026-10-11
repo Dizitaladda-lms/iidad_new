@@ -76,9 +76,9 @@ export const allCourses = [
     author: 'IIDAD Academy',
     rating: 4.8,
     ratingsCount: '2,540',
-    duration: 6,
+    duration: 12,
     tags: ['Bestseller'],
-    img: '/courseThumbnail/advanced/React%20%26%20Redux%206%20months.png',
+    img: '/courseThumbnail/advanced/advanced-react-redux.webp',
     description: 'Advanced patterns in React, state management, and performance optimization.',
   },
   {
@@ -100,7 +100,7 @@ export const allCourses = [
     ratingsCount: '1,900',
     duration: 12,
     tags: [],
-    img: '/courseThumbnail/diploma/JAVASCRIPT%20ALGORITHMS%2012months.png',
+    img: '/courseThumbnail/diploma/diploma-javascript-algorithms.webp',
     description: 'Algorithmic thinking and JavaScript-focused algorithm study for interviews and problem solving.',
   },
   {
@@ -111,7 +111,7 @@ export const allCourses = [
     ratingsCount: '2,800',
     duration: 12,
     tags: ['Bestseller'],
-    img: '/courseThumbnail/diploma/FULLSTACK%20DEVELOPMENT%2012months.png',
+    img: '/courseThumbnail/diploma/diploma-fullstack.webp',
     description: 'Fullstack curriculum covering frontend, backend, databases and cloud deployment.',
   },
   {
@@ -122,7 +122,7 @@ export const allCourses = [
     ratingsCount: '420',
     duration: 3,
     tags: [],
-    img: '/courseThumbnail/certification/three.js.png',
+    img: '/courseThumbnail/certification/certification-threejs.webp',
     description: 'Create web animations and interactive visualizations using three.js.',
   },
   {
@@ -144,7 +144,7 @@ export const allCourses = [
     ratingsCount: '3,400',
     duration: 12,
     tags: ['Bestseller'],
-    img: '/courseThumbnail/diploma/FULLSTACK%20DEVELOPMENT%20with%20gen%20ai%2012months.png',
+    img: '/courseThumbnail/diploma/diploma-fullstack-ai.webp',
     description: 'Fullstack development infused with generative AI modules and practical projects.',
   },
 ];
