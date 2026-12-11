@@ -255,35 +255,6 @@
   font-size: 14px;
 }
 
-/* PRICE */
-.priceRow {
-  display: flex;
-  gap: 8px;
-  align-items: center;
-  margin-top: 8px;
-  flex-wrap: wrap;
-}
-
-.price {
-  color: #9ca3af;
-  font-weight: 600;
-  font-size: 13px;
-}
-
-.oldPrice {
-  color: #6b7280;
-  text-decoration: line-through;
-  font-size: 12px;
-}
-
-.installment {
-  color: #9fff8b;
-  font-size: 18px;
-  font-weight: 800;
-  margin-left: 8px;
-  line-height: 1;
-}
-
 .durationBadge {
   margin-left: auto;
   background: rgba(255, 255, 255, 0.03);

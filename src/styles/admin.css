@@ -2,15 +2,17 @@
   min-height: 100vh;
   display: grid;
   grid-template-columns: 280px 1fr;
+  background: #f3f5f9;
 }
 
 .admin-nav {
   padding: 2.5rem 2rem;
-  background: none;
-  color: #e2e8f0;
+  background: #ffffff;
+  color: #1f2430;
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
+  border-right: 1px solid #e3e6ed;
 }
 
 .admin-nav h2 {
@@ -42,11 +44,11 @@
 
 .admin-main {
   padding: 3rem;
-  background: none;
+  background: #f3f5f9;
 }
 
 .admin-panel {
-  background: none;
+  background: #ffffff;
   padding: 2.5rem;
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-card);
@@ -104,7 +106,7 @@ textarea {
   border: 1px solid #e3e6ed;
   padding: 0.85rem 1rem;
   font-size: 1rem;
-  background: none;
+  background: #ffffff;
   color: #1f2430;
 }
 
@@ -122,7 +124,7 @@ small {
 .schemas-section {
   margin: 2rem 0;
   padding: 1.5rem;
-  background: none;
+  background: #f8f9fb;
   border: 1px solid #e3e6ed;
   border-radius: var(--radius-md);
 }
@@ -145,7 +147,7 @@ small {
 }
 
 .schema-item {
-  background: none;
+  background: #ffffff;
   border: 1px solid #e3e6ed;
   border-radius: 0.75rem;
   padding: 1rem;
@@ -182,14 +184,14 @@ small {
 }
 
 .btn--secondary {
-  background: none;
+  background: #ffffff;
   color: #2563eb;
   border: 1px solid #2563eb;
 }
 
 .btn--secondary:hover:not(:disabled) {
-  background: none;
-  color: #fff;
+  background: #2563eb;
+  color: #ffffff;
 }
 
 .btn--danger {
@@ -199,8 +201,8 @@ small {
 }
 
 .btn--danger:hover:not(:disabled) {
-  background: none;
-  color: #fff;
+  background: #dc2626;
+  color: #ffffff;
 }
 
 
@@ -213,7 +215,7 @@ small {
   border: 1px solid #e3e6ed;
   border-radius: var(--radius-md);
   overflow: hidden;
-  background: none;
+  background: #ffffff;
   color: #1f2430;
 }
 
@@ -222,12 +224,12 @@ small {
   gap: 0.25rem;
   padding: 0.4rem;
   border-bottom: 1px solid var(--color-border);
-  background: none;
+  background: #f8f9fb;
 }
 
 .editor__toolbar button {
   border: none;
-  background: none;
+  background: transparent;
   font-weight: 600;
   padding: 0.4rem 0.75rem;
   border-radius: 0.5rem;
@@ -235,8 +237,8 @@ small {
 }
 
 .editor__toolbar button.active {
-  background: none;
-  color: #fff;
+  background: #e0e7ff;
+  color: #3730a3;
 }
 
 .plain-editor {
@@ -248,7 +250,7 @@ small {
   color: #1f2430;
   outline: none;
   border: none;
-  background: none;
+  background: #ffffff;
   cursor: text;
   text-align: left;
   direction: ltr;
@@ -306,14 +308,14 @@ small {
 
 /* ReactQuill Editor Styles */
 .blog-editor-quill {
-  background: none;
+  background: #ffffff;
   color: #1f2430;
 }
 
 .blog-editor-quill .ql-toolbar {
   border: none;
   border-bottom: 1px solid #e3e6ed;
-  background: none;
+  background: #f8f9fb;
   padding: 0.75rem;
 }
 
@@ -349,7 +351,7 @@ small {
 
 .blog-editor-quill .ql-toolbar button:hover,
 .blog-editor-quill .ql-toolbar button.ql-active {
-  background-color: none;
+  background-color: #eef2ff;
 }
 
 .blog-editor-quill .ql-toolbar button.ql-active {
@@ -380,7 +382,7 @@ small {
   border-radius: 4px;
   padding: 4px 8px;
   margin: 0 2px;
-  background: none;
+  background: #ffffff;
   color: #1f2430;
 }
 
@@ -535,8 +537,8 @@ small {
 
 .admin-logout {
   align-self: flex-start;
-  color: #e2e8f0;
-  border-color: rgba(226, 232, 240, 0.4);
+  color: #475569;
+  border-color: #cbd5e1;
 }
 
 .empty {
@@ -720,6 +722,8 @@ small {
     flex-direction: row;
     flex-wrap: wrap;
     align-items: center;
+    border-right: 0;
+    border-bottom: 1px solid #e3e6ed;
   }
 
   .admin-nav nav {
@@ -731,7 +735,15 @@ small {
 
 @media (max-width: 768px) {
   .admin-main {
-    padding: 1.5rem;
+    padding: 1rem;
+  }
+
+  .admin-nav {
+    padding: 1.25rem 1rem;
+  }
+
+  .admin-panel {
+    padding: 1.25rem;
   }
 
   .admin-panel__header {

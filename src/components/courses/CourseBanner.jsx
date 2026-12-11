@@ -523,8 +523,6 @@ export default function CourseBanner({ course, recommendedCourses = [] }) {
           </div>
           <div className={styles.recoGrid}>
             {recommendedCourses.map((c) => {
-              const { price: recPrice, oldPrice: recOld } = computePrices(c.duration);
-                const recMonths = Math.max(1, Number(c.duration) || 1);
               return (
                 <article key={c.slug} className={styles.recoCard}>
                   <Link href={`/courses/${c.slug}`} className={styles.recoCardLink}>
@@ -547,12 +545,6 @@ export default function CourseBanner({ course, recommendedCourses = [] }) {
                         <span className={styles.ratingStar}>★</span>
                         <span className={styles.recoRatingValue}>{c.rating}</span>
                         <span className={styles.recoRatingCount}>({c.ratingsCount})</span>
-                      </div>
-
-                      <div className={styles.recoPriceRow}>
-                        <span className={styles.recoPrice}>{formatPrice(recPrice)}</span>
-                        <span className={styles.recoOldPrice}>{formatPrice(recOld)}</span>
-                        <span className={styles.recoInstallment}>or {formatPrice(Math.ceil(recPrice / recMonths))}/month</span>
                       </div>
                     </div>
                   </Link>

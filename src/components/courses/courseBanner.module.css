@@ -570,30 +570,6 @@
   font-size: 12px;
 }
 
-.recoPriceRow {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-}
-
-.recoPrice {
-  color: #9fff8b;
-  font-weight: 800;
-  font-size: 15px;
-}
-
-.recoOldPrice {
-  color: #6b7280;
-  text-decoration: line-through;
-  font-size: 13px;
-}
-
-.recoInstallment {
-  color: #9ca3af;
-  font-size: 13px;
-}
-
 @media (max-width: 768px) {
   .container {
     padding: 0 1rem;

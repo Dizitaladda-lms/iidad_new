@@ -40,11 +40,6 @@ const CourseSection2 = ({ variant = "default" }) => {
     return { price, oldPrice: base };
   };
 
-  const formatPrice = (n) => {
-    if (n == null) return "";
-    return `₹${String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",")}`;
-  };
-
   const filteredCourses = useMemo(() => {
     const lower = query.trim().toLowerCase();
 
@@ -371,19 +366,6 @@ const CourseSection2 = ({ variant = "default" }) => {
                         <span className={styles.ratingCount}>({course.ratingsCount})</span>
                       </div>
 
-                      <div className={styles.priceRow}>
-                        {(() => {
-                          const p = computePrices(course);
-                          const months = Math.max(1, Number(course.duration) || 1);
-                          return (
-                            <>
-                              <span className={styles.price}>{formatPrice(p.price)}</span>
-                              <span className={styles.oldPrice}>{formatPrice(p.oldPrice)}</span>
-                              <span className={styles.installment}>or {formatPrice(Math.ceil(p.price / months))}/month</span>
-                            </>
-                          );
-                        })()}
-                      </div>
                     </div>
                   </Link>
                 </article>
