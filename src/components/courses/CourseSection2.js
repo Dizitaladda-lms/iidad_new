@@ -368,6 +368,12 @@ const CourseSection2 = ({ variant = "default" }) => {
 
                     </div>
                   </Link>
+                  <button
+                    type="button"
+                    className={`${styles.counsellingButton} demoButtonForm`}
+                  >
+                    Get Counselling
+                  </button>
                 </article>
               ))}
 

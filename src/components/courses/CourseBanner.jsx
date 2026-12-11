@@ -1,6 +1,7 @@
 "use client"
 import React, { useMemo, useState } from 'react'
 import Link from 'next/link'
+import DemoBookingModal from '@/components/DemoBookingModal'
 import styles from './courseBanner.module.css'
 
 const computePrices = (duration) => {
@@ -255,6 +256,7 @@ export default function CourseBanner({ course, recommendedCourses = [] }) {
 
   return (
     <>
+      <DemoBookingModal />
       <section className={styles.bannerWrapper}>
         <div className={styles.container}>
           <Link href="/courses" className={styles.backLink}>← Back to all courses</Link>
@@ -548,6 +550,12 @@ export default function CourseBanner({ course, recommendedCourses = [] }) {
                       </div>
                     </div>
                   </Link>
+                  <button
+                    type="button"
+                    className={`${styles.recoCounsellingButton} demoButtonForm`}
+                  >
+                    Get Counselling
+                  </button>
                 </article>
               );
             })}

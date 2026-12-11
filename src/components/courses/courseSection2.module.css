@@ -492,6 +492,24 @@
   color: #6b7280;
 }
 
+.counsellingButton {
+  margin: 0 20px 20px;
+  padding: 11px 14px;
+  border: 1px solid #9fff8b;
+  border-radius: 8px;
+  background: #9fff8b;
+  color: #111827;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.counsellingButton:hover {
+  background: #7ee06a;
+  transform: translateY(-1px);
+}
+
 .noResult {
   grid-column: 1 / -1;
   text-align: center;
