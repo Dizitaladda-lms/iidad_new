@@ -6,22 +6,6 @@ import courses from "@/data/courses.json";
 import styles from "./enroll.module.css";
 import { useState } from "react";
 
-const computePrices = (duration) => {
-  const monthly = 10000;
-  const months = Number(duration) || 0;
-  const base = months * monthly;
-  let discount = 0;
-  if (months === 12) discount = 10000;
-  else if (months === 6 || months === 3 || months === 4) discount = 5000;
-  const price = Math.max(0, base - discount);
-  return { price, oldPrice: base };
-};
-
-const formatPrice = (n) => {
-  if (n == null) return "";
-  return `₹${String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",")}`;
-};
-
 export default function EnrollPage({ params }) {
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
@@ -48,10 +32,6 @@ export default function EnrollPage({ params }) {
   const course = courses.find((c) => c.slug === slug);
   if (!course) return <main className={styles.wrapper}><div className={styles.container}><p className={styles.muted}>Course not found.</p></div></main>;
 
-  const { price, oldPrice } = computePrices(course.duration);
-  const saved = oldPrice > 0 ? oldPrice - price : 0;
-  const pct = oldPrice > 0 ? Math.round((saved / oldPrice) * 100) : 0;
-  const installmentMonths = Math.max(1, Number(course.duration) || 1);
   const thumbnailPath = course.img || `/courseThumbnail/${course.slug}.jpg`;
 
   return (
@@ -180,21 +160,6 @@ export default function EnrollPage({ params }) {
 
             <div className={styles.divider}></div>
 
-            <div className={styles.priceHeader}>
-              <div className={styles.priceOption}>
-                <div className={styles.priceLabel}>Full Payment</div>
-                <div className={styles.currentPrice}>{formatPrice(price)}</div>
-                <div className={styles.priceRow}>
-                  <div className={styles.originalPrice}>{formatPrice(oldPrice)}</div>
-                  {pct > 0 && <div className={styles.discount}>{pct}% off</div>}
-                </div>
-              </div>
-              <div className={styles.priceOption}>
-                <div className={styles.priceLabel}>Easy Installments</div>
-                <div className={styles.installmentPrice}>{formatPrice(Math.ceil(price / installmentMonths))}<span className={styles.perMonth}>/month</span></div>
-                <div className={styles.installmentNote}>{installmentMonths} monthly payments</div>
-              </div>
-            </div>
 
             <div className={styles.includes}>
               <h3 className={styles.includesTitle}>This course includes:</h3>
